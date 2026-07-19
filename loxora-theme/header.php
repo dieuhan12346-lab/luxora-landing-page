@@ -18,11 +18,16 @@
 <header class="site-header">
   <div class="wrap nav">
     <a href="#home" class="logo" data-link aria-label="Luxora home">
-      <svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true">
-        <rect x="1" y="1" width="24" height="24" rx="6" stroke="#C6F24A" stroke-width="1.5"/>
-        <path d="M7 18V8M7 18h7M12 14l3-4 3 5 2-7" stroke="#C6F24A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <svg width="28" height="28" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="lxHex" x1="3" y1="2" x2="23" y2="24" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#1E40AF"/><stop offset="1" stop-color="#38BDF8"/>
+          </linearGradient>
+        </defs>
+        <path d="M13 1.4 23 7.2 23 18.8 13 24.6 3 18.8 3 7.2Z" stroke="url(#lxHex)" stroke-width="2.3" stroke-linejoin="round"/>
+        <path d="M13 8 17.3 10.5 17.3 15.5 13 18 8.7 15.5 8.7 10.5Z" fill="url(#lxHex)"/>
       </svg>
-      Luxora<span class="dot">.</span>
+      Luxora
     </a>
     <nav class="nav-links" id="navLinks" aria-label="Primary">
       <a href="#home" data-link>Home</a>
@@ -32,7 +37,7 @@
       <a href="#contact" data-link>Contact</a>
     </nav>
     <div class="nav-right">
-      <a href="https://fp-a-app.vercel.app/" class="btn btn-primary" target="_blank" rel="noopener">Open the app <span class="arr">→</span></a>
+      <a href="https://app.luxorasystem.com/" class="btn btn-primary" target="_blank" rel="noopener">Open the app <span class="arr">→</span></a>
       <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>

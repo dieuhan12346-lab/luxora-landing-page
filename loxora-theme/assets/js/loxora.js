@@ -278,7 +278,7 @@ function renderModulePage(key){
         '<ol class="mod-steps">'+steps+'</ol>'+
         (m.note ? '<p class="mod-note reveal">'+m.note+'</p>' : '')+
         '<div class="mod-cta reveal">'+
-          '<a class="btn btn-primary" href="https://fp-a-app.vercel.app/" target="_blank" rel="noopener">Open the app <span class="arr">&rarr;</span></a>'+
+          '<a class="btn btn-primary" href="https://app.luxorasystem.com/" target="_blank" rel="noopener">Open the app <span class="arr">&rarr;</span></a>'+
           '<a class="btn btn-ghost" href="#contact" data-link>Talk to us</a>'+
         '</div>'+
       '</div>'+

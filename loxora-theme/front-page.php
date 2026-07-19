@@ -9,7 +9,7 @@
         <h1 class="reveal">Put your FP&A and operations on <em>autopilot.</em></h1>
         <p class="lede reveal">Luxora unifies budgeting, forecasting, and financial modeling into one automated workspace — so finance teams at SMEs and global enterprises spend less time wrangling spreadsheets and more time driving strategy.</p>
         <div class="hero-cta reveal">
-          <a href="https://fp-a-app.vercel.app/" class="btn btn-primary" target="_blank" rel="noopener">Open the app <span class="arr">→</span></a>
+          <a href="https://app.luxorasystem.com/" class="btn btn-primary" target="_blank" rel="noopener">Open the app <span class="arr">→</span></a>
           <a href="#listings" class="btn btn-ghost" data-link>See it in action</a>
         </div>
       </div>
@@ -179,7 +179,7 @@
         <h2>Ready to put finance on autopilot?</h2>
         <p>Create a company profile and upload one invoice list — you'll read your 13-week forecast in minutes. No call needed to start.</p>
         <div class="band-cta">
-          <a href="https://fp-a-app.vercel.app/" class="btn btn-dark" target="_blank" rel="noopener">Open the app <span class="arr">→</span></a>
+          <a href="https://app.luxorasystem.com/" class="btn btn-dark" target="_blank" rel="noopener">Open the app <span class="arr">→</span></a>
           <a href="#contact" class="btn btn-band-ghost" data-link>Talk to us</a>
         </div>
       </div>
@@ -329,7 +329,7 @@
       <div class="cta-band reveal">
         <h2>See where your cash lands in 13 weeks.</h2>
         <p>Create a company profile, upload your invoices, and read the forecast — free to start, and your data carries over if you upgrade.</p>
-        <a href="https://fp-a-app.vercel.app/" class="btn btn-dark" target="_blank" rel="noopener">Open the app <span class="arr">→</span></a>
+        <a href="https://app.luxorasystem.com/" class="btn btn-dark" target="_blank" rel="noopener">Open the app <span class="arr">→</span></a>
       </div>
     </div>
   </section>
@@ -453,7 +453,7 @@
         <h2>Try it on your own numbers.</h2>
         <p>Open the app and upload one invoice list — that is usually enough to see whether Luxora fits. Questions? Talk to us instead.</p>
         <div class="band-cta">
-          <a href="https://fp-a-app.vercel.app/" class="btn btn-dark" target="_blank" rel="noopener">Open the app <span class="arr">→</span></a>
+          <a href="https://app.luxorasystem.com/" class="btn btn-dark" target="_blank" rel="noopener">Open the app <span class="arr">→</span></a>
           <a href="#contact" class="btn btn-band-ghost" data-link>Talk to us</a>
         </div>
       </div>
@@ -589,7 +589,7 @@
         <h2>See it on your own numbers</h2>
         <p>Open the app, create a company profile and upload your first invoice — your data is kept when you upgrade. Or send us a question.</p>
         <div class="band-cta">
-          <a href="https://fp-a-app.vercel.app/" class="btn btn-dark" target="_blank" rel="noopener">Open the app <span class="arr">→</span></a>
+          <a href="https://app.luxorasystem.com/" class="btn btn-dark" target="_blank" rel="noopener">Open the app <span class="arr">→</span></a>
           <a href="#contact" class="btn btn-band-ghost" data-link>Talk to us</a>
         </div>
       </div>
@@ -645,7 +645,7 @@
         </div>
         <div class="info-row">
           <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg></span>
-          <div><div class="k">Try it now</div><div class="v"><a href="https://fp-a-app.vercel.app/" target="_blank" rel="noopener" style="color:inherit">Open the app — no install needed</a></div></div>
+          <div><div class="k">Try it now</div><div class="v"><a href="https://app.luxorasystem.com/" target="_blank" rel="noopener" style="color:inherit">Open the app — no install needed</a></div></div>
         </div>
         <div class="info-row">
           <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>

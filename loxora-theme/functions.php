@@ -20,21 +20,43 @@ function loxora_setup() {
 add_action( 'after_setup_theme', 'loxora_setup' );
 
 function loxora_assets() {
+	$dir = get_template_directory();
+	$uri = get_template_directory_uri();
+	// Version = thời điểm sửa file (filemtime) → mỗi lần deploy đổi CSS/JS, trình duyệt và
+	// LiteSpeed tự nạp bản mới, khách không phải hard-refresh.
+	$css = $dir . '/assets/css/loxora.css';
+	$js  = $dir . '/assets/js/loxora.js';
 	wp_enqueue_style(
 		'loxora-main',
-		get_template_directory_uri() . '/assets/css/loxora.css',
+		$uri . '/assets/css/loxora.css',
 		array(),
-		LOXORA_VER
+		file_exists( $css ) ? filemtime( $css ) : LOXORA_VER
 	);
 	wp_enqueue_script(
 		'loxora-main',
-		get_template_directory_uri() . '/assets/js/loxora.js',
+		$uri . '/assets/js/loxora.js',
 		array(),
-		LOXORA_VER,
+		file_exists( $js ) ? filemtime( $js ) : LOXORA_VER,
 		true
 	);
 }
 add_action( 'wp_enqueue_scripts', 'loxora_assets' );
+
+/* Toàn site chạy theme Luxora, không trang nào dùng Elementor nữa. Elementor + add-on
+ * vẫn bơm CSS toàn cục (tô link/nút/heading/blockquote màu xanh) đè lên theme. Gỡ mọi
+ * stylesheet của Elementor ở front-end để dứt xung đột tận gốc. Chạy priority cao để
+ * gỡ SAU khi Elementor đã enqueue. */
+function loxora_strip_elementor_css() {
+	if ( is_admin() ) return;
+	$styles = wp_styles();
+	if ( ! $styles ) return;
+	foreach ( (array) $styles->queue as $handle ) {
+		if ( preg_match( '/elementor|xpro|swiper|^e-/i', $handle ) ) {
+			wp_dequeue_style( $handle );
+		}
+	}
+}
+add_action( 'wp_enqueue_scripts', 'loxora_strip_elementor_css', 9999 );
 
 /* Marketing site — no comments, no emoji cruft. */
 add_action( 'init', function () {

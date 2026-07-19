@@ -36,7 +36,7 @@
         <h4>Get in touch</h4>
         <div class="foot-links">
           <a href="mailto:luxora@luxorasystem.com">luxora@luxorasystem.com</a>
-          <a href="https://fp-a-app.vercel.app/" target="_blank" rel="noopener">Open the app</a>
+          <a href="https://app.luxorasystem.com/" target="_blank" rel="noopener">Open the app</a>
           <a href="#contact" data-link>Contact us</a>
         </div>
       </div>

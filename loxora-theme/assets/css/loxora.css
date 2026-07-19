@@ -485,3 +485,28 @@ section{position:relative}
 button.clink, button.more{
   font-family:inherit; background:none; border:none; cursor:pointer; padding:0;
 }
+
+/* ============ GUARD: đè CSS toàn cục của Elementor (plugin đang bật) ============
+   Elementor bơm style cho <button> thô (nút FAQ) → nền xanh dương, và tô màu
+   heading toàn cục → chữ tối trên nền tối. Ép về đúng thiết kế Luxora. */
+.faq .faq-q{
+  -webkit-appearance:none; appearance:none;
+  background:transparent !important; color:var(--bone) !important;
+  border:none !important; box-shadow:none !important;
+}
+.paper .faq .faq-q{ color:var(--ink-on-paper) !important; }
+.faq .faq-item{ background:transparent !important; }
+/* heading trên nền tối phải sáng; nền giấy (.paper) mới tối */
+h1, h2, h3{ color:var(--bone); }
+.paper h1, .paper h2, .paper h3{ color:var(--ink-on-paper); }
+/* nút lọc Listings: nút không active phải trong suốt (Elementor cho nền xanh) */
+.filter-bar button{
+  -webkit-appearance:none; appearance:none;
+  background:transparent !important; color:var(--bone-dim) !important;
+}
+.filter-bar button.active{ background:var(--signal) !important; color:var(--ink) !important; }
+/* hamburger mobile: giữ viền, bỏ nền xanh Elementor */
+.menu-toggle{ background:transparent !important; }
+/* <button class="btn"> (nút Send form): Elementor đè được .btn-primary → ép lại đúng màu */
+button.btn.btn-primary{ background:var(--signal) !important; color:var(--ink) !important; }
+button.btn.btn-dark{ background:var(--ink-on-paper) !important; color:var(--paper) !important; }
