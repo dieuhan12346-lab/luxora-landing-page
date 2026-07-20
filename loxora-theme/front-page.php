@@ -65,7 +65,7 @@
       <div class="benefits">
         <article class="benefit reveal">
           <div class="ic">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C6F24A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2E6BFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
           </div>
           <span class="idx">01</span>
           <h3>Forecast with odds</h3>
@@ -73,7 +73,7 @@
         </article>
         <article class="benefit reveal">
           <div class="ic">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C6F24A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2E6BFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg>
           </div>
           <span class="idx">02</span>
           <h3>Bookkeeping that reads itself</h3>
@@ -81,7 +81,7 @@
         </article>
         <article class="benefit reveal">
           <div class="ic">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C6F24A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2Z"/></svg>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2E6BFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2Z"/></svg>
           </div>
           <span class="idx">03</span>
           <h3>Told what to do next</h3>
@@ -305,17 +305,17 @@
         <h2>We're not another dashboard tool.</h2>
       </div>
       <div class="benefits">
-        <article class="benefit reveal" style="background:rgba(12,18,14,.03);border-color:rgba(12,18,14,.1)">
+        <article class="benefit reveal" style="background:rgba(255,255,255,.03);border-color:rgba(255,255,255,.1)">
           <span class="idx" style="color:var(--signal-deep)">A</span>
           <h3 style="color:var(--ink-on-paper)">Local rules, built in</h3>
           <p style="color:var(--paper-dim)">Journal entries follow Circular 200 for Vietnamese entities and IFRS 15 for international ones — not a generic chart of accounts bolted on afterwards.</p>
         </article>
-        <article class="benefit reveal" style="background:rgba(12,18,14,.03);border-color:rgba(12,18,14,.1)">
+        <article class="benefit reveal" style="background:rgba(255,255,255,.03);border-color:rgba(255,255,255,.1)">
           <span class="idx" style="color:var(--signal-deep)">B</span>
           <h3 style="color:var(--ink-on-paper)">Forecast, not just dashboards</h3>
           <p style="color:var(--paper-dim)">Most tools show you what already happened. Luxora simulates what happens next — and tells you which customers to chase to avoid running dry.</p>
         </article>
-        <article class="benefit reveal" style="background:rgba(12,18,14,.03);border-color:rgba(12,18,14,.1)">
+        <article class="benefit reveal" style="background:rgba(255,255,255,.03);border-color:rgba(255,255,255,.1)">
           <span class="idx" style="color:var(--signal-deep)">C</span>
           <h3 style="color:var(--ink-on-paper)">Minutes, not a rollout</h3>
           <p style="color:var(--paper-dim)">No consultants, no 12-month implementation. Sign in, create a company profile, upload an invoice list — you see entries and a forecast in the same session.</p>
