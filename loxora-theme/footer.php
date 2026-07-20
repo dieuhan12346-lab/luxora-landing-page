@@ -3,11 +3,11 @@
     <div class="foot-grid">
       <div>
         <a href="#home" class="logo" data-link aria-label="Luxora home">
-          <svg width="24" height="24" viewBox="0 0 26 26" fill="none" aria-hidden="true">
-            <rect x="1" y="1" width="24" height="24" rx="6" stroke="#C6F24A" stroke-width="1.5"/>
-            <path d="M7 18V8M7 18h7M12 14l3-4 3 5 2-7" stroke="#C6F24A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <svg width="24" height="24" viewBox="0 0 100 100" fill="#2563EB" aria-hidden="true">
+            <path fill-rule="evenodd" d="M50 3 90.7 26.5 90.7 73.5 50 97 9.3 73.5 9.3 26.5Z M50 20 76 35 76 65 50 80 24 65 24 35Z"/>
+            <path fill-rule="evenodd" d="M50 28 69 39 69 61 50 72 31 61 31 39Z M50 37 61.3 43.5 61.3 56.5 50 63 38.7 56.5 38.7 43.5Z"/>
           </svg>
-          Luxora<span class="dot">.</span>
+          Luxora
         </a>
         <p class="foot-about">FP&A and operating automation software for SMEs and international enterprises. Finance, on autopilot.</p>
       </div>
